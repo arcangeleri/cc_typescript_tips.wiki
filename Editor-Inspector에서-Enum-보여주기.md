@@ -1,2 +1,1 @@
-    @property ({type: cc.Enum(PlayerType)})
-    collisionType: PlayerType = PlayerType.ALLIN;
+[Code](https://github.com/arcangeleri/cc_typescript_tips/blob/master/inspector_enum_property.ts)    
